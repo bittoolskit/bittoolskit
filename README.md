@@ -1,16 +1,32 @@
-## Hi there 👋
+# BitToolsKit
 
-<!--
-**bittoolskit/bittoolskit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Free Localization File QA Checker for JSON, YAML and PO/POT.**
 
-Here are some ideas to get you started:
+Find missing keys, duplicates and placeholder errors in your browser — files are checked locally and never uploaded, with no sign-up required.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👉 **[Try the free checker](https://bittoolskit.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=bittoolskit)**
+
+## What it checks
+
+- Missing and extra translation keys
+- Duplicate keys
+- Empty and possibly untranslated strings
+- Placeholder mismatches — `{name}`, `{{count}}`, `%s`, `%1$s` and ICU arguments
+- ICU plural/select structure, HTML tags and whitespace differences
+
+## Supported formats
+
+- **JSON** — nested and flat locale files (i18next, vue-i18n, next-intl and similar)
+- **YAML** — `.yml` / `.yaml` locale files
+- **PO / POT** — gettext files, including contexts, plural forms and fuzzy entries
+
+Compare one source file against multiple target languages at once, then export a CSV or JSON report for translators and release checks.
+
+## Localization guides
+
+- [Localization in CI/CD: Automated Locale Checks in Your Pipeline](https://bittoolskit.com/localization-in-ci-cd/?utm_source=github&utm_medium=profile_readme&utm_campaign=bittoolskit)
+- [Plural Forms in Translation: CLDR Categories and File-Level Checks](https://bittoolskit.com/plural-forms-in-translation/?utm_source=github&utm_medium=profile_readme&utm_campaign=bittoolskit)
+- [Untranslated Strings: Finding Source-Language Leftovers in Target Files](https://bittoolskit.com/untranslated-strings/?utm_source=github&utm_medium=profile_readme&utm_campaign=bittoolskit)
+- [Read all localization guides](https://bittoolskit.com/blog/?utm_source=github&utm_medium=profile_readme&utm_campaign=bittoolskit)
+
+🌐 [bittoolskit.com](https://bittoolskit.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=bittoolskit)
